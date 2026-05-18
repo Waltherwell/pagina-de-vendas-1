@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Progressiva Havana | Oferta Black</title>
+
+<style>
+body{margin:0;font-family:sans-serif;background:#000;color:#fff;text-align:center}
+.container{max-width:500px;margin:auto;padding:15px}
+
+h1{font-size:26px;margin:10px 0}
+h1 span{color:#00ff88}
+
+.video{
+width:100%;
+border-radius:10px;
+margin:15px 0;
+}
+
+.btn{
+display:block;
+background:#00c853;
+color:#fff;
+padding:18px;
+border-radius:8px;
+font-size:18px;
+font-weight:800;
+text-decoration:none;
+margin:20px 0;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.05)}
+100%{transform:scale(1)}
+}
+
+.price{
+font-size:38px;
+color:#00ff88;
+font-weight:800;
+}
+
+.old{
+text-decoration:line-through;
+color:#aaa;
+}
+
+.stock{color:#ff4444;font-weight:700}
+
+.timer{font-size:28px;color:#ff4444;margin:10px 0}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+ALISE SEU CABELO EM CASA<br>
+<span>SEM FORMOL E SEM SALÃO</span>
+</h1>
+
+<p>Resultado profissional com aplicação simples</p>
+
+<!-- VIDEO 1 -->
+<video class="video" autoplay muted loop playsinline>
+  <source src="1º Prog 060524 Feed.mp4" type="video/mp4">
+</video>
+
+<div class="timer">
+⏳ <span id="min">02</span>:<span id="sec">14</span>
+</div>
+
+<div class="old">De R$ 388,00</div>
+<div class="price">R$ 198,00</div>
+
+<a href="https://entrega.logzz.com.br/pay/mem3qe42w/prog-veget-havana-1x198-entrega-garantida-080526" class="btn">
+🔥 COMPRAR AGORA
+</a>
+
+<div class="stock">
+⚠️ Restam apenas <span id="stock">7</span> unidades
+</div>
+
+<!-- IMAGEM BLACK -->
+<img src="WhatsApp Image 2024-12-07 at 16.34.23.jpeg" class="video">
+
+<!-- VIDEO 2 -->
+<video class="video" autoplay muted loop playsinline>
+  <source src="2º Prog 060524 Feed.mp4" type="video/mp4">
+</video>
+
+<a href="https://entrega.logzz.com.br/pay/mem3qe42w/prog-veget-havana-1x198-entrega-garantida-080526" class="btn">
+💳 FINALIZAR COMPRA AGORA
+</a>
+
+</div>
+
+<script>
+// TIMER
+let t=134;
+setInterval(()=>{
+t--;
+if(t<=0)t=134;
+
+let m=String(Math.floor(t/60)).padStart(2,'0');
+let s=String(t%60).padStart(2,'0');
+
+document.getElementById('min').textContent=m;
+document.getElementById('sec').textContent=s;
+
+},1000);
+
+// ESTOQUE
+let stock=7;
+function reduce(){
+setTimeout(()=>{
+if(stock>1){
+stock--;
+document.getElementById('stock').textContent=stock;
+reduce();
+}
+},Math.random()*30000+15000);
+}
+reduce();
+</script>
+
+<div style="max-width:500px;margin:30px auto;padding:15px">
+
+  <!-- GARANTIA -->
+  <div style="background:#0f172a;color:#fff;padding:20px;border-radius:10px;margin-bottom:20px;">
+    <h3 style="margin:0 0 10px;">🔒 Compra 100% Segura</h3>
+    <p style="font-size:14px;color:#cbd5e1;">
+      Você não corre nenhum risco. O pagamento é realizado somente quando o produto chegar no seu endereço.
+    </p>
+    <p style="color:#00ff88;font-weight:700;">
+      ✔ Sem pagamento antecipado<br>
+      ✔ Sem risco<br>
+      ✔ Garantia de entrega
+    </p>
+  </div>
+
+  <!-- POLÍTICA -->
+  <div style="background:#111;color:#aaa;padding:20px;border-radius:10px;margin-bottom:20px;">
+    <h3 style="color:#fff;margin:0 0 10px;">📦 Política de Entrega</h3>
+    <p style="font-size:14px;">
+      Enviamos para todo o Brasil. Após o pedido, seu produto será despachado rapidamente.
+    </p>
+    <p style="color:#00ff88;font-weight:700;">
+      💳 Você paga somente quando receber o produto.
+    </p>
+  </div>
+
+  <!-- PROVA SOCIAL -->
+  <div style="background:#1a1a1a;color:#fff;padding:20px;border-radius:10px;">
+    <h3>⭐ Clientes Reais</h3>
+
+    <p>
+      ⭐⭐⭐⭐⭐ “Comprei com medo, mas só paguei quando chegou. Funcionou muito!”<br>
+      <strong style="color:#00ff88;">— Juliana, SP</strong>
+    </p>
+
+    <p>
+      ⭐⭐⭐⭐⭐ “Muito melhor que salão. Já comprei de novo.”<br>
+      <strong style="color:#00ff88;">— Camila, MG</strong>
+    </p>
+
+    <p>
+      ⭐⭐⭐⭐⭐ “Entrega rápida e resultado incrível.”<br>
+      <strong style="color:#00ff88;">— Fernanda, RJ</strong>
+    </p>
+
+    <p style="font-size:13px;color:#aaa;">
+      ✔ Mais de 1.200 pedidos entregues
+    </p>
+  </div>
+
+</div>
+
+<footer style="
+background:#111;
+color:#aaa;
+text-align:center;
+padding:20px;
+font-size:13px;
+margin-top:30px;
+">
+
+  <strong style="color:#fff;">Havana Cosméticos</strong><br>
+
+  Envio para todo o Brasil<br>
+
+  <span style="color:#00ff88;font-weight:700;">
+    💳 Pagamento somente na entrega
+  </span>
+
+  <br><br>
+
+  © 2026 Todos os direitos reservados
+
+</footer>
+
+<div id="notif" style="
+position:fixed;
+bottom:20px;
+left:20px;
+background:#fff;
+color:#000;
+padding:12px 16px;
+border-radius:10px;
+box-shadow:0 8px 30px rgba(0,0,0,0.3);
+font-size:13px;
+max-width:260px;
+transform:translateX(-120%);
+transition:all .4s ease;
+z-index:999;
+">
+  <strong style="color:#0a8f3c;">✔ Compra confirmada</strong><br>
+  <span id="notifText"></span>
+</div>
+
+<script>
+// NOTIFICAÇÕES
+const nomes = [
+"Maria de Curitiba",
+"Juliana de São Paulo",
+"Ana Paula do Rio",
+"Fernanda de BH",
+"Camila de Salvador",
+"Patrícia de Recife",
+"Larissa de Fortaleza",
+"Bianca de Porto Alegre",
+"Martina de Novo Hamburgo",
+"Luana de Sapiranga",
+"Rayane de Árarica",
+"Jussara de Nova Trento",
+"Juliana de Porto Seguro"
+];
+
+const tempos = ["agora","1 min atrás","2 min atrás","3 min atrás"];
+
+const notif = document.getElementById('notif');
+const text = document.getElementById('notifText');
+
+function mostrarNotif(){
+  const nome = nomes[Math.floor(Math.random()*nomes.length)];
+  const tempo = tempos[Math.floor(Math.random()*tempos.length)];
+
+  text.innerText = `${nome} garantiu o kit (${tempo})`;
+
+  notif.style.transform = "translateX(0)";
+
+  setTimeout(()=>{
+    notif.style.transform = "translateX(-120%)";
+  },4000);
+
+  setTimeout(mostrarNotif, Math.random()*15000 + 10000);
+}
+
+setTimeout(mostrarNotif, 6000);
+</script>
+
+</body>
+</html>
